@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Price Estimator | Yollivia's Sweet Treats</title>
+  <meta name="description" content="Yollivia's Sweet Treats: customized chocolate-based moist cakes and celebration cakes in Gasan, Marinduque.">
+  <link rel="icon" href="assets/images/logo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <nav class="navbar navbar-expand-lg sticky-top" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><img src="assets/images/logo.png" alt="Yollivia's Sweet Treats logo" class="navbar-logo"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainMenu">
+        <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Our Products</a></li>
+        <li class="nav-item"><a class="nav-link active" href="estimator.html" aria-current="page">Price Estimator</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="how-to-order.html">How to Order</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main>
+<section class="page-banner">
+  <div class="container">
+    <h1>Price Estimator</h1>
+    <p class="mb-0">Estimate the price of your cake by size and quantity</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-6">
+        <div class="info-box">
+          <h2 class="h3">Calculate Your Estimate</h2>
+          <form id="estimatorForm" novalidate>
+            <div class="mb-3">
+              <label for="cakeType" class="form-label fw-bold">Cake option</label>
+              <select id="cakeType" class="form-select">
+                <option value="twoTier">Two-Tier Cake</option>
+                <option value="threeTier">Three-Tier Cake (Customized)</option>
+                <option value="singleTier">Single-Tier Cake</option>
+                <option value="tray">Tray</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label for="cakeSize" class="form-label fw-bold">Size</label>
+              <select id="cakeSize" class="form-select"></select>
+            </div>
+            <div class="mb-3">
+              <label for="quantity" class="form-label fw-bold">Quantity</label>
+              <input type="number" id="quantity" class="form-control" value="1" min="1" max="50">
+              <div class="invalid-feedback" id="quantityError"></div>
+            </div>
+            <button type="submit" class="btn btn-burgundy">Calculate</button>
+          </form>
+          <div class="estimate-result" id="estimateResult" aria-live="polite">
+            <p class="mb-0">Choose your options and press Calculate.</p>
+          </div>
+          <p class="small mt-3 mb-0"><strong>Disclaimer:</strong> This is only an estimate based on our price chart. Customized designs, special toppers and delivery may change the final price. We confirm the final price when you order.</p>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="info-box">
+          <h2 class="h3">Price Guide</h2>
+          <p class="small">Each tier is 4 inches high.</p>
+          <div class="table-responsive">
+            <table class="table price-table">
+              <caption>Two-tier cakes</caption>
+              <thead><tr><th scope="col">Size (top / bottom)</th><th scope="col">Price</th></tr></thead>
+              <tbody>
+                <tr><td>4" / 6"</td><td>&#8369;2,280</td></tr>
+                <tr><td>5" / 8"</td><td>&#8369;3,180</td></tr>
+                <tr><td>6" / 9"</td><td>&#8369;3,680</td></tr>
+                <tr><td>7" / 10" (includes 1 dozen 3/4-size cupcakes)</td><td>&#8369;4,180</td></tr>
+              </tbody>
+            </table>
+            <table class="table price-table">
+              <caption>Three-tier cakes (customized)</caption>
+              <thead><tr><th scope="col">Size (top / middle / bottom)</th><th scope="col">Price</th></tr></thead>
+              <tbody>
+                <tr><td>5" / 7" / 9"</td><td>&#8369;5,980</td></tr>
+                <tr><td>6" / 8" / 10"</td><td>&#8369;6,980</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="small mb-0">Single-tier cakes and trays: Contact us for quotation.<br><strong>Special toppers:</strong> order 3&ndash;4 weeks before the occasion.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-5">
+      <h2 class="h3">Our Price Chart</h2>
+      <img src="assets/images/tier-cake-price-chart.png" alt="Yollivia's two-tier and three-tier cake price chart" class="price-chart soft-shadow mt-3">
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-4">
+        <img src="assets/images/logo.png" alt="Yollivia's Sweet Treats logo" class="footer-logo mb-3">
+        <p>A Sweet Treat For You.<br>Customized chocolate-based moist cakes and celebration cakes.</p>
+      </div>
+      <div class="col-6 col-md-3">
+        <h2>Explore</h2>
+        <ul class="list-unstyled">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="products.html">Our Products</a></li>
+          <li><a href="estimator.html">Price Estimator</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="how-to-order.html">How to Order</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-5">
+        <h2>Contact</h2>
+        <ul class="list-unstyled">
+          <li>Gasan, Marinduque, Philippines</li>
+          <li><a href="tel:+639984557104">0998 455 7104</a></li>
+          <li><a href="mailto:yolliviassweettreats@gmail.com">yolliviassweettreats@gmail.com</a></li>
+          <li><a href="https://www.facebook.com/yolliviasweettreats" target="_blank" rel="noopener">Facebook: Yollivia's Sweet Treats</a></li>
+        </ul>
+      </div>
+    </div>
+    <hr>
+    <p class="text-center small mb-0">&copy; 2026 Yollivia's Sweet Treats. School project: Home-based Food Seller Showcase.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
